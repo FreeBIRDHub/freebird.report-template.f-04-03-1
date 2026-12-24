@@ -1,0 +1,2 @@
+MAINTENANCE_AGENCY_ID,TABLE_ID,NAME,CODE,DESCRIPTION,HAS_OPEN_COLUMNS,HAS_OPEN_ROWS,HAS_OPEN_SHEETS,VALID_FROM,VALID_TO
+FREEBIRD,F_04.03.1,Breakdown of financial assets by instrument and by counterparty sector: financial assets at fair value through other comprehensive income,F_04.03.1,Breakdown of financial assets by instrument and by counterparty sector: financial assets at fair value through other comprehensive income,False,False,False,2026-03-01,9999-12-31
